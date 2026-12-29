@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rata-rata Rapor · SMA Negeri 1 Kedungreja</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--n:#1d2a6b;--y:#ffc93c;--c:#ff6b6b;--g:#0f9d6e;--p:#f4f6ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--n);background:#fff radial-gradient(#c9d2ff 1.5px,transparent 1.5px) 0 0/24px 24px;min-height:100vh}
+main{max-width:760px;margin:auto;padding:20px 16px 50px}
+h1,h2{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}
+h1{font-size:clamp(34px,8vw,60px)}h2{font-size:28px;margin-bottom:14px}
+section{display:none}section.on{display:block;animation:in .5s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes in{from{opacity:0;transform:translateX(50px) scale(.97)}}
+.card{background:#fff;border:3px solid var(--n);border-radius:22px;padding:22px;box-shadow:8px 8px 0 var(--y)}
+.hero{text-align:center;padding-top:30px}.hero p{margin:16px 0 26px;font-size:18px}
+.book{width:170px;height:210px;margin:0 auto 34px;background:var(--n);border-left:18px solid var(--c);border-radius:6px 22px 22px 6px;box-shadow:12px 14px 0 var(--y);color:#fff;font:800 58px/210px 'Bricolage Grotesque';animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(3deg)}}
+button{font:700 16px 'Plus Jakarta Sans';color:var(--n);background:var(--y);border:3px solid var(--n);border-radius:40px;padding:12px 28px;box-shadow:0 5px 0 var(--n);cursor:pointer;transition:.15s}
+button:hover{transform:translateY(-2px)}button:active{transform:translateY(5px);box-shadow:none}
+.back{padding:6px 17px;font-size:22px;background:#fff;margin-bottom:16px}
+label{display:block;font-weight:700;margin:12px 0 5px}
+input,select{width:100%;font:600 16px 'Plus Jakarta Sans';color:var(--n);padding:11px;border:2px solid #c9d2ff;border-radius:12px;background:#fff}
+input:focus,select:focus{outline:3px solid var(--y);border-color:var(--n)}
+.bad{border-color:var(--c);background:#fff0f0}
+.tabs{display:flex;gap:6px;margin-bottom:12px}.tabs button{flex:1;padding:9px 0;box-shadow:none;background:#fff}
+.tabs button.on{background:var(--n);color:#fff}.tabs button.ok:after{content:" ✓"}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 14px}
+.row{display:flex;align-items:center;gap:8px;background:var(--p);border-radius:12px;padding:7px 8px 7px 12px;animation:pop .4s both}
+.row span{flex:1;font-weight:600;font-size:14px}.row input{width:78px;flex:none}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;justify-content:center}
+.msg{color:#d92d2d;font-weight:700;margin-top:6px;min-height:20px;font-size:14px}
+.big{font:800 clamp(60px,17vw,110px) 'Bricolage Grotesque';text-align:center}
+.center{text-align:center}
+.sem{display:flex;gap:8px;align-items:center;margin:8px 0;font-weight:700;font-size:14px}
+.bar{flex:1;height:14px;background:var(--p);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--c);border-radius:9px;animation:grow 1.2s both}
+@keyframes grow{from{width:0}}
+.v{border-left:8px solid var(--g);background:var(--p);border-radius:10px;padding:10px 12px;margin:8px 0}.v.no{border-color:var(--c)}
+.conf{position:fixed;top:-20px;width:9px;height:15px;pointer-events:none;animation:fall 2.8s ease-in forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+#print{display:none}
+body{animation:dots 5s linear infinite;overflow-x:hidden}
+@keyframes dots{to{background-position:24px 24px}}
+.deco{position:fixed;top:0;width:14px;height:14px;border-radius:4px;z-index:-1;animation:rise 12s linear infinite}
+@keyframes rise{from{transform:translateY(105vh)}to{transform:translateY(-5vh) rotate(720deg)}}
+.hero h1,.hero p,.hero button{animation:pop .7s both}.hero p{animation-delay:.2s}.hero button{animation:pop .7s .4s both,beat 1.8s 1.2s infinite}
+@keyframes beat{50%{scale:1.08}}
+input,select{transition:.25s}input:focus,select:focus{scale:1.02}
+.card{animation:pop .6s both}.big{animation:beat 1.6s infinite}.v{animation:in .6s both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@page{size:A4;margin:10mm}
+@media print{
+body{background:#fff;color:#000;min-height:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+main,.conf,.deco{display:none}*{animation:none!important}#print{display:block;font-size:10px}
+#print h3{text-align:center;font-size:15px;margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th,td{border:1px solid #333;padding:2.5px 5px;text-align:center}
+td:first-child{text-align:left}th{background:#dfe4ff}td.x{background:#777}}
+</style>
+</head>
+<body>
+<main>
+<section class="on hero">
+<div class="book">A+</div>
+<h1>Hitung rata-rata rapormu</h1>
+<p>Semester 1 sampai 5<br><b>SMA Negeri 1 Kedungreja</b></p>
+<button onclick="go(1)">Mulai</button>
+</section>
+
+<section>
+<button class="back" onclick="go(0)" aria-label="Kembali">←</button>
+<div class="card">
+<h2>Kenalan dulu</h2>
+<label for="nama">Nama lengkap</label><input id="nama" autocomplete="name" oninput="this.value=this.value.toUpperCase()">
+<label for="kelas">Kelas</label><select id="kelas"></select>
+<div class="msg" id="m1"></div>
+<div class="acts"><button onclick="mulaiNilai()">Isi nilai rapor</button></div>
+</div>
+</section>
+
+<section>
+<button class="back" onclick="go(1)" aria-label="Kembali">←</button>
+<div class="card">
+<h2>Nilai rapor</h2>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="mapel"></div>
+<div class="msg" id="m2"></div>
+<div class="acts"><button id="next" onclick="lanjut()">Lanjut</button></div>
+</div>
+</section>
+
+<section>
+<button class="back" onclick="go(2)" aria-label="Kembali">←</button>
+<div class="card">
+<h2>Validasi TKA (opsional)</h2>
+<div id="tka"></div>
+<div class="msg" id="m3"></div>
+<div class="acts"><button onclick="hitung()">Lihat hasil</button></div>
+</div>
+</section>
+
+<section>
+<button class="back" onclick="go(3)" aria-label="Kembali">←</button>
+<div class="card" id="hasil"></div>
+<div class="acts"><button onclick="window.print()">🖨 Cetak rekap</button></div>
+</section>
+</main>
+<div id="print"></div>
+
+<script>
+const N={ag:"Pendidikan Agama",pp:"Pendidikan Pancasila",in:"Bahasa Indonesia",mt:"Matematika",fi:"Fisika",ki:"Kimia",bi:"Biologi",so:"Sosiologi",ek:"Ekonomi",sj:"Sejarah",ge:"Geografi",en:"Bahasa Inggris",pj:"Pendidikan Jasmani, Olahraga, dan Kesehatan",if:"Informatika",jw:"Bahasa Jawa",pk:"Prakarya dan Kewirausahaan",sb:"Seni Budaya",ml:"Matematika Lanjut",il:"Bahasa Indonesia Lanjut",el:"Bahasa Inggris Lanjut",sl:"Sejarah Lanjut"};
+const K=k=>("ag pp in mt "+k+" sb").split(" ");
+const X="ag pp in mt fi ki bi so ek sj ge en pj if jw pk".split(" ");
+const C=["fi ki bi sj en pj if jw ml","bi ek sj ge en pj jw il el","ki bi sj en pj if jw pk ml","fi ki sj en pj jw pk ml el","ek sj ge en pj if jw pk ml","bi ek sj ge en pj jw pk sl","ki bi sj en pj jw pk el sl","so sj ge en pj jw pk el sl"].map(K);
+const $=i=>document.getElementById(i), S=[...document.querySelectorAll("section")];
+let data={}, sem=1, hasilTKA=[];
+const list=s=>s<3?X:C[$("kelas").value];
+const num=(s,max)=>{s=String(s??"").trim();if(!/^\d{1,3}([.,]\d{1,2})?$/.test(s))return null;const n=+s.replace(",",".");return n<=max?n:null};
+const f=n=>n.toFixed(2).replace(".",",");
+const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+const esc=s=>s.replace(/[&<>"]/g,c=>"&#"+c.charCodeAt(0)+";");
+$("kelas").add(new Option("Pilih kelas",""));
+C.forEach((_,i)=>$("kelas").add(new Option("XII.F"+(i+1),i)));
+
+function go(i){S.forEach((s,j)=>s.classList.toggle("on",i==j));scrollTo(0,0)}
+function mulaiNilai(){
+ if(!$("nama").value.trim())return $("m1").textContent="Isi nama lengkap dulu.";
+ if($("kelas").value==="")return $("m1").textContent="Pilih kelas dulu.";
+ $("m1").textContent="";tab(1);go(2)}
+const val=(s,k)=>num(data[s+k],100);
+const lengkap=s=>list(s).every(k=>val(s,k)!==null);
+
+function tanda(){[...$("tabs").children].forEach((b,i)=>{b.className=(i+1==sem?"on ":"")+(lengkap(i+1)?"ok":"")});$("next").textContent=sem<5?"Semester "+(sem+1):"Lanjut ke TKA"}
+function tab(s){
+ sem=s;$("m2").textContent="";
+ $("tabs").innerHTML=[1,2,3,4,5].map(i=>`<button onclick="tab(${i})">S${i}</button>`).join("");
+ $("mapel").innerHTML=list(s).map((k,i)=>`<label class="row" style="animation-delay:${i*30}ms;margin:0"><span>${N[k]}</span><input inputmode="decimal" data-k="${s+k}" value="${esc(data[s+k]||"")}" aria-label="${N[k]}"></label>`).join("");
+ tanda()}
+$("mapel").oninput=e=>{const t=e.target;data[t.dataset.k]=t.value;t.classList.toggle("bad",t.value!==""&&num(t.value,100)===null);tanda()};
+function lanjut(){
+ if(!lengkap(sem))return $("m2").textContent="Lengkapi semua nilai semester "+sem+" .";
+ if(sem<5){tab(sem+1);return scrollTo(0,0)}
+ const s=[1,2,3,4,5].find(i=>!lengkap(i));
+ if(s){tab(s);return $("m2").textContent="Semester "+s+" belum lengkap."}
+ formTKA();go(3)}
+
+let kelasTKA;
+function formTKA(){
+ if(kelasTKA===$("kelas").value)return;kelasTKA=$("kelas").value;
+ const skor=i=>`<input id="t${i}" inputmode="decimal" onblur="const n=num(this.value,800);if(n!==null)this.value=f(n)">`;
+ $("tka").innerHTML=["mt","in","en"].map((k,i)=>`<label>${N[k]} (wajib)</label>${skor(i)}`).join("")+[3,4].map(i=>`<label>Mapel pilihan ${i-2}</label><input id="p${i}" placeholder="Ketik nama mapel di kelasmu" oninput="cek(${i})"><div class="msg" id="e${i}"></div>${skor(i)}`).join("")}
+function cari(t){
+ t=t.toLowerCase().replace(/\s+/g," ").trim().replace(/\bmtk\b/,"matematika").replace(/\bindo\b/,"indonesia").replace(/\bing\b/,"inggris").replace(/^sej\b/,"sejarah").replace(/^(indonesia|inggris)/,"bahasa $1").replace(/^pkwu$/,"prakarya dan kewirausahaan");
+ return C[$("kelas").value].find(k=>!["mt","in","en"].includes(k)&&N[k].toLowerCase()==t)}
+function cek(i){const t=$("p"+i).value,ok=!t.trim()||cari(t);$("e"+i).textContent=ok?"":"Tidak ada mapel pilihan ini di kelasmu";$("p"+i).classList.toggle("bad",!ok)}
+
+const rapor=k=>avg([1,2,3,4,5].map(s=>val(s,k)).filter(v=>v!==null));
+function hitung(){
+ const err=m=>$("m3").textContent=m;err("");hasilTKA=[];let dipakai=[];
+ for(let i=0;i<5;i++){
+  const raw=$("t"+i).value.trim(), nama=i>2?$("p"+i).value.trim():"";
+  if(!raw&&!nama)continue;
+  const k=i<3?["mt","in","en"][i]:cari(nama);
+  if(!k)return err("Periksa nama mapel pilihan "+(i-2)+".");
+  if(dipakai.includes(k))return err("Mapel pilihan tidak boleh sama.");
+  const n=num(raw,800);
+  if(n===null)return err("Isi nilai TKA "+N[k]+" dengan benar.");
+  dipakai.push(k);
+  /* konversi 800 → 100, tidak ditampilkan */
+  const d=Math.round((n/8-rapor(k))*100)/100;
+  hasilTKA.push({k,n,ok:d>=0,jarak:Math.abs(d),persen:Math.max(0,100-Math.abs(d))})}
+ tampil();go(4)}
+
+function tampil(){
+ const per=[1,2,3,4,5].map(s=>avg(list(s).map(k=>val(s,k))));
+ const all=avg([1,2,3,4,5].flatMap(s=>list(s).map(k=>val(s,k))));
+ const nama=$("nama").value.trim(), kelas="XII.F"+(+$("kelas").value+1);
+ const puji=all>=90?"Luar biasa":all>=85?"Nilai sangat baik":all>=75?"Nilai baik":"Tetap semangat";
+ const ringkas=hasilTKA.length?`Valid ${hasilTKA.filter(x=>x.ok).length} dari ${hasilTKA.length} mapel, kesesuaian ${f(avg(hasilTKA.map(x=>x.persen)))}%`:"";
+ $("hasil").innerHTML=`<p class="center">Rata-rata semester 1–5</p><div class="big" id="angka">0</div><h2 class="center">${puji}, ${esc(nama)}! 🎉</h2>`
+ +per.map((v,i)=>`<div class="sem">S${i+1}<div class="bar"><i style="width:${v}%"></i></div>${f(v)}</div>`).join("")
+ +(ringkas?`<h2 style="margin-top:22px">Validasi TKA</h2><b>${ringkas}</b>`+hasilTKA.map(x=>`<div class="v ${x.ok?"":"no"}"><b>${N[x.k]}: ${x.ok?"Valid":"Tidak valid"} (${f(x.persen)}%)</b><br>Jarak ${f(x.jarak)} poin ${x.ok?"sama atau di atas":"di bawah"} rata-rata rapor</div>`).join(""):"");
+ const t0=performance.now();
+ const hit=t=>{const p=Math.max(0,Math.min(1,(t-t0)/1200));$("angka").textContent=f(all*p);if(p<1)requestAnimationFrame(hit)};requestAnimationFrame(hit);
+ for(let i=0;i<60;i++){const c=document.createElement("i");c.className="conf";c.style.cssText=`left:${Math.random()*100}vw;background:${["#1d2a6b","#ffc93c","#ff6b6b","#0f9d6e"][i%4]};animation-delay:${Math.random()}s`;document.body.append(c);setTimeout(()=>c.remove(),4000)}
+ const semua=[...new Set([1,3].flatMap(list))];
+ $("print").innerHTML=`<h3>REKAP NILAI RAPOR<br>SMA NEGERI 1 KEDUNGREJA</h3><p><b>Nama:</b> ${esc(nama)}<br><b>Kelas:</b> ${kelas}</p><table><tr><th>Mata pelajaran</th>${[1,2,3,4,5].map(s=>"<th>Sem "+s+"</th>").join("")}<th>Rata-rata</th></tr>`
+ +semua.map(k=>`<tr><td>${N[k]}</td>${[1,2,3,4,5].map(s=>list(s).includes(k)?`<td>${f(val(s,k))}</td>`:'<td class="x"></td>').join("")}<td>${f(rapor(k))}</td></tr>`).join("")
+ +`<tr><th>Rata-rata</th>${per.map(v=>"<th>"+f(v)+"</th>").join("")}<th>${f(all)}</th></tr></table>`
+ +(ringkas?`<table><tr><th>Mapel TKA</th><th>Nilai TKA</th><th>Status</th><th>Kesesuaian</th><th>Jarak</th></tr>${hasilTKA.map(x=>`<tr><td>${N[x.k]}</td><td>${f(x.n)}</td><td>${x.ok?"Valid":"Tidak valid"}</td><td>${f(x.persen)}%</td><td>${f(x.jarak)}</td></tr>`).join("")}</table><p><b>${ringkas}</b></p>`:"")}
+/* nilai yang melebihi batas ditolak */
+document.addEventListener("input",e=>{const t=e.target,max=t.dataset.k?100:/^t\d$/.test(t.id)?800:0;if(!max)return;
+ const v=t.value;if(!/^\d{0,3}([.,]\d{0,2})?$/.test(v)||+v.replace(",",".")>max){t.value=t.dataset.p??t.defaultValue;t.animate([{translate:"-8px"},{translate:"8px"},{translate:"0"}],300)}else t.dataset.p=v},true);
+for(let i=0;i<16;i++){const d=document.createElement("i");d.className="deco";d.style.cssText=`left:${Math.random()*100}%;animation-delay:-${Math.random()*12}s;background:${["#ffc93c","#ff6b6b","#0f9d6e","#8da2ff"][i%4]}`;document.body.append(d)}
+</script>
+</body>
+</html>
